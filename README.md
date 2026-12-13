@@ -56,9 +56,9 @@ I am an **AI-focused Full-Stack Software Engineer** who builds and ships **produ
 | Project | Highlights | Tech Stack | Link |
 | :--- | :--- | :--- | :---: |
 | **MeraAI** | Full-stack multi-module AI platform featuring real-time conversation, image generation, code execution, voice, file tools, and live market/news APIs. | Next.js, TypeScript, MERN, OpenAI, Gemini AI, Tailwind CSS | [Live Demo](https://mera-ai-one.vercel.app/) |
-| **DSR Group Financial Platform** | Production 40+ page financial analytics platform with live stock pipelines and interactive SIP, EMI, Retirement, and Insurance calculators. | Next.js, TypeScript, Node.js, REST APIs, SEO | [Live Site](https://dsrgroupmandsaur.com/) |
+| **DSR Group Financial Platform** | Production 40+ page financial analytics platform with live stock pipelines and interactive SIP, EMI, Retirement, and Insurance calculators. | Next.js, TypeScript, Node.js, REST APIs, SEO | [Live Demo](https://dsrgroupmandsaur.com/) |
 | **PawToGo** | Real-time pet pickup booking and tracking platform with automated workflows, dashboards, and notification pipelines. | MERN Stack, AI Integrations, Tailwind CSS | [Live Demo](https://paw-to-go.vercel.app/) |
-| **Eclipse Mall** | Interactive, animation-rich frontend web experience engineered for smooth motion and responsive UI performance. | Next.js, GSAP, Tailwind CSS | [GitHub](https://github.com/bhipendar14) |
+| **Eclipse Mall** | Interactive, animation-rich frontend web experience engineered for smooth motion and responsive UI performance. | Next.js, GSAP, Tailwind CSS | [Live Demo](https://eclipse-mall.vercel.app/) |
 
 ---
 
